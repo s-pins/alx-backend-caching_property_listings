@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+
+# Python cache
+*.pyc
+__pycache__/
+
+# Database
+db.sqlite3
+results.sqlite
+
+# Environment variables
+.env
+
+# Log files
+*.log
+
+# Media files
+media/
