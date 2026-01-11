@@ -80,14 +80,14 @@ DATABASES = {
         'USER': 'user',
         'PASSWORD': 'password',
         'HOST': 'localhost', # or 'postgres' if running in docker
-        'PORT': '5434',
+        'PORT': '5432',
     }
 }
 
 CACHES = {
     "default": {
         "BACKEND": "django_redis.cache.RedisCache",
-        "LOCATION": "redis://127.0.0.1:6380/1",
+        "LOCATION": "redis://127.0.0.1:6379/1",
         "OPTIONS": {
             "CLIENT_CLASS": "django_redis.client.DefaultClient",
         }
